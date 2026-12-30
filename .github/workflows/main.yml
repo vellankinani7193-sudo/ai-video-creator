@@ -1,0 +1,18 @@
+
+name: AI Video Creator
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 12 * * *'
+
+jobs:
+  create-video:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start cloud video creator
+        run: |
+          echo "AI Creative Studio started!"
+          echo "Daily schedule: 6 PM India time"
+          echo "Cloud automation is running."
